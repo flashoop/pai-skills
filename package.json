@@ -1,0 +1,39 @@
+{
+  "name": "@flashoop/pai-skills",
+  "version": "0.1.0",
+  "description": "PAI skill specification, loader, linter and community skills for authorized security agent workers",
+  "license": "Apache-2.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flashoop/pai-skills.git"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./lint": "./src/lint.ts"
+  },
+  "bin": {
+    "pai-skill": "./src/cli.ts"
+  },
+  "files": [
+    "src",
+    "skills",
+    "SPEC.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "bun": ">=1.4.0"
+  },
+  "scripts": {
+    "test": "bun test",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "typecheck": "tsc --noEmit",
+    "skill-lint": "bun run src/cli.ts lint skills community"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.7",
+    "@types/bun": "^1.4.4",
+    "typescript": "^7.0.2"
+  }
+}

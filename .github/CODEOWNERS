@@ -1,0 +1,4 @@
+# The spec, the loader, the linter and CI need a maintainer's approval.
+/SPEC.md          @flashoop
+/src/             @flashoop
+/.github/         @flashoop
