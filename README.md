@@ -32,8 +32,20 @@ All built-in community skills live under [`skills/`](skills/) (namespace: `commu
 | [`recon-notes`](skills/recon-notes/SKILL.md) | Turn `httpx` and `katana` output into concise, grounded recon notes |
 | [`http-surface-recon`](skills/http-surface-recon/SKILL.md) | Build a structured HTTP endpoint inventory for authorized hosts |
 | [`tech-stack-notes`](skills/tech-stack-notes/SKILL.md) | Record detected technologies from headers, cookies, and response markers |
+| [`response-headers-audit`](skills/response-headers-audit/SKILL.md) | Read-only audit of security, cookie, CORS, and caching headers on in-scope origins |
 | [`scope-discipline`](skills/scope-discipline/SKILL.md) | Keep agent activity strictly inside allowed hosts, rate, and read-only limits |
 | [`evidence-writing`](skills/evidence-writing/SKILL.md) | Write reproducible, redacted evidence records |
+
+### Blue Team (`bt-*`)
+
+Defensive skills carry the `bt-` prefix and `tags: [blue-team, ...]`. The folder layout stays
+flat (`skills/bt-<name>/SKILL.md`); the prefix and the tag are the grouping.
+
+| Skill | Purpose |
+| :--- | :--- |
+| [`bt-log-triage`](skills/bt-log-triage/SKILL.md) | Triage supplied log excerpts into a timeline and suspicious-activity clusters |
+| [`bt-config-hardening`](skills/bt-config-hardening/SKILL.md) | Review the externally observable hardening of in-scope origins and rank fixes |
+| [`bt-remediation-report`](skills/bt-remediation-report/SKILL.md) | Write a remediation report a service owner can act on |
 
 ---
 

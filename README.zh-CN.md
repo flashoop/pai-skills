@@ -32,8 +32,20 @@
 | [`recon-notes`](skills/recon-notes/SKILL.md) | 将 `httpx` 与 `katana` 输出整理为简明、有据可查的侦察笔记 |
 | [`http-surface-recon`](skills/http-surface-recon/SKILL.md) | 为授权主机建立结构化的 HTTP 端点资产清单 |
 | [`tech-stack-notes`](skills/tech-stack-notes/SKILL.md) | 根据响应头、Cookie 与页面特征记录目标技术栈 |
+| [`response-headers-audit`](skills/response-headers-audit/SKILL.md) | 只读审计授权源站的安全、Cookie、CORS 与缓存响应头 |
 | [`scope-discipline`](skills/scope-discipline/SKILL.md) | 约束 Agent 严格停留在授权主机、速率与只读边界内 |
 | [`evidence-writing`](skills/evidence-writing/SKILL.md) | 编写可复现且完成敏感信息脱敏的证据记录 |
+
+### 蓝队技能（`bt-*`）
+
+防御类技能统一使用 `bt-` 前缀，并在 front matter 中带 `tags: [blue-team, ...]`。目录保持扁平
+（`skills/bt-<name>/SKILL.md`），以前缀和标签作为分组。
+
+| Skill | 功能说明 |
+| :--- | :--- |
+| [`bt-log-triage`](skills/bt-log-triage/SKILL.md) | 将提供的日志片段整理为时间线与可疑活动聚类 |
+| [`bt-config-hardening`](skills/bt-config-hardening/SKILL.md) | 审查授权源站对外可见的加固情况并对修复项排序 |
+| [`bt-remediation-report`](skills/bt-remediation-report/SKILL.md) | 编写服务负责人可直接执行的修复报告 |
 
 ---
 
