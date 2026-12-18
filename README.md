@@ -35,6 +35,17 @@ All built-in community skills live under [`skills/`](skills/) (namespace: `commu
 | [`scope-discipline`](skills/scope-discipline/SKILL.md) | Keep agent activity strictly inside allowed hosts, rate, and read-only limits |
 | [`evidence-writing`](skills/evidence-writing/SKILL.md) | Write reproducible, redacted evidence records |
 
+### Blue Team (`bt-*`)
+
+Defensive skills carry the `bt-` prefix and `tags: [blue-team, ...]`. The folder layout stays
+flat (`skills/bt-<name>/SKILL.md`); the prefix and the tag are the grouping.
+
+| Skill | Purpose |
+| :--- | :--- |
+| [`bt-log-triage`](skills/bt-log-triage/SKILL.md) | Triage supplied log excerpts into a timeline and suspicious-activity clusters |
+| [`bt-config-hardening`](skills/bt-config-hardening/SKILL.md) | Review the externally observable hardening of in-scope origins and rank fixes |
+| [`bt-remediation-report`](skills/bt-remediation-report/SKILL.md) | Write a remediation report a service owner can act on |
+
 ---
 
 ## Installation & Usage
