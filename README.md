@@ -54,7 +54,7 @@ flat (`skills/bt-<name>/SKILL.md`); the prefix and the tag are the grouping.
 Requires [Bun](https://bun.sh) `1.4+`. Zero runtime dependencies.
 
 ```bash
-bun add github:flashoop/pai-skills#v0.1.0
+bun add github:flashoop/pai-skills#v0.2.0
 ```
 
 ### Load Skills Programmatically

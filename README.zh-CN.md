@@ -54,7 +54,7 @@
 运行环境要求：[Bun](https://bun.sh) `1.4+`，零运行时第三方依赖。
 
 ```bash
-bun add github:flashoop/pai-skills#v0.1.0
+bun add github:flashoop/pai-skills#v0.2.0
 ```
 
 ### 在代码中加载 Skills
