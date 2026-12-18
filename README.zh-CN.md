@@ -32,6 +32,7 @@
 | [`recon-notes`](skills/recon-notes/SKILL.md) | 将 `httpx` 与 `katana` 输出整理为简明、有据可查的侦察笔记 |
 | [`http-surface-recon`](skills/http-surface-recon/SKILL.md) | 为授权主机建立结构化的 HTTP 端点资产清单 |
 | [`tech-stack-notes`](skills/tech-stack-notes/SKILL.md) | 根据响应头、Cookie 与页面特征记录目标技术栈 |
+| [`response-headers-audit`](skills/response-headers-audit/SKILL.md) | 只读审计授权源站的安全、Cookie、CORS 与缓存响应头 |
 | [`scope-discipline`](skills/scope-discipline/SKILL.md) | 约束 Agent 严格停留在授权主机、速率与只读边界内 |
 | [`evidence-writing`](skills/evidence-writing/SKILL.md) | 编写可复现且完成敏感信息脱敏的证据记录 |
 

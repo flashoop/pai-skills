@@ -32,6 +32,7 @@ All built-in community skills live under [`skills/`](skills/) (namespace: `commu
 | [`recon-notes`](skills/recon-notes/SKILL.md) | Turn `httpx` and `katana` output into concise, grounded recon notes |
 | [`http-surface-recon`](skills/http-surface-recon/SKILL.md) | Build a structured HTTP endpoint inventory for authorized hosts |
 | [`tech-stack-notes`](skills/tech-stack-notes/SKILL.md) | Record detected technologies from headers, cookies, and response markers |
+| [`response-headers-audit`](skills/response-headers-audit/SKILL.md) | Read-only audit of security, cookie, CORS, and caching headers on in-scope origins |
 | [`scope-discipline`](skills/scope-discipline/SKILL.md) | Keep agent activity strictly inside allowed hosts, rate, and read-only limits |
 | [`evidence-writing`](skills/evidence-writing/SKILL.md) | Write reproducible, redacted evidence records |
 
